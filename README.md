@@ -1,0 +1,1 @@
+# snapworth-privacy
